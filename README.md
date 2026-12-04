@@ -9,7 +9,7 @@ To use the program, first run server.py in a terminal. Then open another termina
 
 I created this software to learn how computers communicate over a network and practice using Python sockets.
 
-[Software Demo Video](VIDEO_LINK_HERE)
+[Software Demo Video](https://youtu.be/PEKZkTEwGKg)
 
 # Network Communication
 
